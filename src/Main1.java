@@ -11,5 +11,6 @@ public class Main1{
         r=sc.nextFloat();
         i=p*n*r/100;
         System.out.println("simple interest = "+i);
+        System.out.println("hi");
     }
 }
